@@ -14,6 +14,12 @@ and sanitized role templates. It does not contain the manuscript, experimental
 results, datasets, trained weights, historical agent sessions, or private runtime
 configuration. It is not a complete experiment-reproduction package.
 
+## Manuscript and code snapshot
+
+- **Manuscript** — CueAudit: A Traceable Data-Quality Service for Dataset Shortcut Risk Auditing
+- **Submission venue** — *Applied Sciences* (MDPI), Computing and Artificial Intelligence section
+- **Code snapshot** — [`v0.1.1-applied-sciences`](https://github.com/PeiYuanHao/CueAudit-github/releases/tag/v0.1.1-applied-sciences)
+
 ## Quick start
 
 Python 3.10 or newer is required. The metadata core uses only the standard library.
@@ -105,12 +111,8 @@ tests/             mathematical, state-transition and image checks
 See [release scope](docs/release-scope.md) for extraction boundaries and limitations.
 No experimental performance claims are published in this repository.
 
-## License and submission snapshot
+## License
 
 CueAudit code and public workspace documentation are provided under the
 [MIT License](LICENSE). External dependencies retain their own licenses; see
 [third-party dependency notes](THIRD_PARTY_NOTICES.md).
-
-The licensed submission snapshot is
-[v0.1.1-prl](https://github.com/PeiYuanHao/CueAudit-github/releases/tag/v0.1.1-prl).
-The earlier `v0.1.0-prl` tag is preserved at its original commit.

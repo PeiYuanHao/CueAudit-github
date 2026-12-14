@@ -9,6 +9,12 @@ CueAudit 将候选捷径线索、可执行统计测量、固定阈值筛查和�
 配对模型证据解析接口及五角色模板。它不是历史实验的完整复现包。
 仓库不提供论文、实验结果、数据集、模型权重、私人 OpenClaw 配置或会话记录。
 
+## 投稿信息与代码版本
+
+- 稿件题目：CueAudit: A Traceable Data-Quality Service for Dataset Shortcut Risk Auditing
+- 投稿期刊：MDPI *Applied Sciences*，Computing and Artificial Intelligence 栏目
+- 对应代码版本：[`v0.1.1-applied-sciences`](https://github.com/PeiYuanHao/CueAudit-github/releases/tag/v0.1.1-applied-sciences)
+
 ## 安装与试运行
 
 需要 Python 3.10 或更新版本。在你选择的 Python 环境中运行：
@@ -60,7 +66,3 @@ python examples/run_five_roles.py --mode offline --output outputs/five-role-demo
 和[公开范围](docs/release-scope.md)。代码及公开工作空间文档采用
 [MIT 许可证](LICENSE)，第三方依赖保留各自许可，详见
 [第三方说明](THIRD_PARTY_NOTICES.md)。
-
-包含许可证的固定投稿版本为
-[v0.1.1-prl](https://github.com/PeiYuanHao/CueAudit-github/releases/tag/v0.1.1-prl)。
-先前的 `v0.1.0-prl` 标签保留原始代码状态。

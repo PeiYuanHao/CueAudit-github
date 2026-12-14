@@ -39,6 +39,6 @@ of the framework; it does not reproduce or substantiate manuscript results.
 CueAudit code and public workspace documents are provided under the root
 [MIT License](../LICENSE), following author confirmation. External dependencies
 retain their own terms; see [third-party notes](../THIRD_PARTY_NOTICES.md).
-The licensed submission snapshot is `v0.1.1-prl`; the original `v0.1.0-prl` tag
-remains at its original commit. This update changes licensing, package metadata
-and documentation, without adding research experiments or changing algorithms.
+The code snapshot for the *Applied Sciences* submission is
+[`v0.1.1-applied-sciences`](https://github.com/PeiYuanHao/CueAudit-github/releases/tag/v0.1.1-applied-sciences).
+Earlier release tags continue to identify their original commits.
